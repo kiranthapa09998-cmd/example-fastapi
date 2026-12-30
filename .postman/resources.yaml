@@ -1,0 +1,15 @@
+# Use this workspace to collaborate
+workspace:
+  id: 63e03b4a-dd2c-49b3-85fa-2a2f448cb4ea
+
+dependencies:
+  collections:
+    59196364-63cff46f-2844-4afd-8025-68b3d063b09b:
+      name: fast apiu
+      path: ../postman/.dependencies/collections/fast apiu
+
+# All resources in the `postman/` folder are automatically registered in Local View.
+# Point to additional files outside the `postman/` folder to register them individually. Example:
+#localResources:
+#  collections:
+#    - ../tests/E2E Test Collection/

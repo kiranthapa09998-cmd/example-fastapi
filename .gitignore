@@ -1,0 +1,4 @@
+postman/.dependencies/
+.env
+__pycache__
+.venv
